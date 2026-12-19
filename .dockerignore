@@ -1,0 +1,15 @@
+# Pastikan file sensitif dan file lokal tidak ikut masuk ke dalam Docker image
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.git/
+.gitignore
+.DS_Store
+notebooks/
+*.ipynb
